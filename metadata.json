@@ -1,0 +1,7 @@
+{
+  "name": "AuraSpace Interiors",
+  "description": "Premium interior design agency website for AuraSpace Interiors based in Hyderabad, featuring a complete portfolio, service breakdown, and AI design assistant.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
